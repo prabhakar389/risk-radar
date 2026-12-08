@@ -1,0 +1,19 @@
+#Read Me
+# Campus Placement & Exam Risk Radar
+
+Streamlit app: flags at-risk students and predicts pass / placement probability
+(Pandas EDA + Logistic Regression + overfitting check).
+
+## Run on your laptop
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## Deploy free (Streamlit Community Cloud)
+1. Create a GitHub repo and upload app.py, requirements.txt (and sample_data.csv).
+2. Go to share.streamlit.io, sign in with GitHub.
+3. New app -> pick the repo -> main file: app.py -> Deploy.
+
+## Using real data
+Upload a CSV in the sidebar with columns:
+attendance, study_hours, cgpa, mock_score, passed (0/1), placed (0/1), student_id (optional).
+sample_data.csv shows the format.
